@@ -1,0 +1,44 @@
+[
+  {
+    "ManufacturePartNumber": "MPN-AX1001",
+    "Manufacture": "Texas Instruments",
+    "SKU": "SKU-10001",
+    "Supplier": "Arrow Electronics",
+    "Description": "High precision voltage regulator IC",
+    "LifeCycle": "Active",
+    "RoHS": "Yes",
+    "NCNR": "No",
+    "QtyBreak": 10,
+    "UnitPrice": 2.75,
+    "TimeStamp": "2026-06-07T10:15:30Z",
+    "AuthoRizeResaller": true
+  },
+  {
+    "ManufacturePartNumber": "MPN-BT2050",
+    "Manufacture": "STMicroelectronics",
+    "SKU": "SKU-10002",
+    "Supplier": "Mouser Electronics",
+    "Description": "Bluetooth low energy module",
+    "LifeCycle": "Active",
+    "RoHS": "Yes",
+    "NCNR": "Yes",
+    "QtyBreak": 5,
+    "UnitPrice": 5.40,
+    "TimeStamp": "2026-06-07T10:20:45Z",
+    "AuthoRizeResaller": false
+  },
+  {
+    "ManufacturePartNumber": "MPN-SN74HC595",
+    "Manufacture": "Texas Instruments",
+    "SKU": "SKU-10003",
+    "Supplier": "Digi-Key",
+    "Description": "8-bit shift register IC",
+    "LifeCycle": "NRND",
+    "RoHS": "Yes",
+    "NCNR": "No",
+    "QtyBreak": 50,
+    "UnitPrice": 0.35,
+    "TimeStamp": "2026-06-07T10:25:10Z",
+    "AuthoRizeResaller": true
+  }
+]

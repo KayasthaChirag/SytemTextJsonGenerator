@@ -1,7 +1,7 @@
-﻿using System.Text.Json.Serialization;
+using System.Text.Json.Serialization;
 using SytemTextJsonGenerator.Core.Models;
 
-namespace SytemTextJsonGenerator;
+namespace SytemTextJsonGenerator.Core;
 
 [JsonSerializable(typeof(Product))]
 [JsonSerializable(typeof(List<Product>))]

@@ -1,5 +1,5 @@
 using System.Diagnostics;
-using SytemTextJsonGenerator;
+using SytemTextJsonGenerator.Core;
 using SytemTextJsonGenerator.Core.IServices;
 using SytemTextJsonGenerator.InfraStructure.Service;
 
