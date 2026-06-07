@@ -8,6 +8,9 @@ namespace SytemTextJsonGenerator;
 
 [JsonSerializable(typeof(Employee))]
 [JsonSerializable(typeof(List<Employee>))]
+
+[JsonSerializable(typeof(MPNPricing))]
+[JsonSerializable(typeof(List<MPNPricing>))]
 public partial class AppJsonContext : JsonSerializerContext
 {
 }
