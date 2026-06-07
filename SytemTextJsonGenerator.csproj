@@ -4,11 +4,17 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <DefaultItemExcludes>$(DefaultItemExcludes);SytemTextJsonGenerator.Core\**;SytemTextJsonGenerator.InfraStructure\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.5" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="SytemTextJsonGenerator.Core\SytemTextJsonGenerator.Core.csproj" />
+    <ProjectReference Include="SytemTextJsonGenerator.InfraStructure\SytemTextJsonGenerator.InfraStructure.csproj" />
   </ItemGroup>
 
 </Project>

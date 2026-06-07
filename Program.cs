@@ -1,5 +1,7 @@
 using System.Diagnostics;
 using SytemTextJsonGenerator;
+using SytemTextJsonGenerator.Core.IServices;
+using SytemTextJsonGenerator.InfraStructure.Service;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -13,6 +15,9 @@ builder.Services.AddControllers()
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+builder.Services.AddScoped<IEmployeeService, EmployeeService>();
+builder.Services.AddScoped<IProductService, ProductService>();
 
 var app = builder.Build();
 

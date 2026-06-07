@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="SytemTextJsonGenerator.Core/SytemTextJsonGenerator.Core.csproj" Id="c768559a-44d8-434c-a390-36616c8332f1" />
   <Project Path="SytemTextJsonGenerator.csproj" />
+  <Project Path="SytemTextJsonGenerator.InfraStructure/SytemTextJsonGenerator.InfraStructure.csproj" Id="3dd7dc74-7361-4319-8c81-ed71c8f2d64b" />
 </Solution>

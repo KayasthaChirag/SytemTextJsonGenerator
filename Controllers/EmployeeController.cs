@@ -1,4 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using SytemTextJsonGenerator.Core.IServices;
+using SytemTextJsonGenerator.Core.Models;
 
 namespace SytemTextJsonGenerator.Controllers
 {
@@ -6,27 +8,17 @@ namespace SytemTextJsonGenerator.Controllers
     [ApiController]
     public class EmployeeController : ControllerBase
     {
-        [HttpGet("GetEmployees")]
-        public IActionResult GetEmployees()
-        {
-            var employees = new List<Employee>
-            {
-                new Employee
-                {
-                    Id = 1,
-                    Name = "Rahul Sharma",
-                    Department = "IT",
-                    Salary = 75000
-                },
-                new Employee
-                {
-                    Id = 2,
-                    Name = "Priya Patel",
-                    Department = "HR",
-                    Salary = 60000
-                }
-            };
+        private readonly IEmployeeService _employeeService;
 
+        public EmployeeController(IEmployeeService employeeService)
+        {
+            _employeeService = employeeService;
+        }
+
+        [HttpGet("GetEmployees")]
+        public async Task<IActionResult> GetEmployees()
+        {
+            var employees = await _employeeService.GetEmployeesAsync();
             return Ok(employees);
         }
     }
