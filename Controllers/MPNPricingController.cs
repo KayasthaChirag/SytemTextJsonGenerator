@@ -21,5 +21,12 @@ namespace SytemTextJsonGenerator.Controllers
             var mPnPricings = await _mPNPricingService.GetMPNPricingsAsync();
             return Ok(mPnPricings);
         }
+
+        [HttpGet("GetMPNPricingsNewtonSoft")]
+        public async Task<IActionResult> GetMPNPricingsNewtonSoft()
+        {
+            var mPnPricings = await _mPNPricingService.GetMPNPricingsNewTonSoftAsync();
+            return Ok(mPnPricings);
+        }
     }
 }
